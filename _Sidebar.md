@@ -24,7 +24,7 @@
   * [p2use](5.7-p2use)
   * [Initialize](5.8-initialize)
   * [IDE](5.9-ide)
-  * [Release](5.10-ide)
+  * [Release](5.10-release)
 * [Developer Guide](6.-Developer-Guide)
   * [Prepare for new SDK Version](6.1-prepare)
 * [FAQ](7.-FAQ)
