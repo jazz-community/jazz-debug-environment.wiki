@@ -15,6 +15,7 @@
   * [Migration](3.7-Migration)
 * [Tasks](5.0-Tasks)
   * [Bootstrap](5.1-Bootstrap)
+  * [Upgrade](5.11-Upgrade)
   * [Setup](5.2-Setup)
   * [Info](5.3-Info)
   * [Run](5.4-Run)
