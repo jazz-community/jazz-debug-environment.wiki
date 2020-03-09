@@ -1,4 +1,4 @@
-# Jazz Development Environment
+# JDE
 * [Home](Home)
 * [Quick Start](2.0-Quick-Start)
   * [Requirements](2.1-Requirements)
