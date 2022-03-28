@@ -3,6 +3,7 @@
 * [Quick Start](2.0-Quick-Start)
   * [Requirements](2.1-Requirements)
   * [Instructions](2.2-Instructions)
+  * [Instructions for EWM 7.0.1 and newer](Instructions-for-EWM-7.0.1-and-newer)
 * [User Guide](3.0-User-Guide)
   * [Links](3.1-Links)
   * [Using the command line](3.2-Using-the-command-line)
